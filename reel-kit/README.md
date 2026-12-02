@@ -8,8 +8,10 @@ Used by the `premium-reel-editor` skill.
 | `engine/motion_engine.py` | plan.json -> HyperFrames `index.html` + `cues.json` (3D card camera, side swaps, light streams/leaks, kinetic Anton captions, text-behind-subject, counters, data pages, glass banners, paper card, native motion blur) |
 | `engine/mix_sfx.py` | voice untouched + SFX from cues (+ optional ducked music) |
 | `engine/transcribe.py` | faster-whisper medium word timings (`hi`, VAD on); re-run on tail windows if it drops words |
-| `sfx/` | 17 royalty-free SFX synthesized from scratch (`sfxgen.py` regenerates them) |
-| `fonts/` | Poppins 600/800 (as inter600/inter800), Caveat 700 (script), Anton (OFL) |
+| `sfx_premium/` | 20 ElevenLabs premium SFX (use first) |
+| `sfx/` | 17 SFX synthesized from scratch (fallback; `sfxgen.py` regenerates them) |
+| `icons/` | Gemini-generated 3D icons with transparent backgrounds |
+| `fonts/` | Poppins 600/800 (as inter600/inter800), Caveat 700 (script), Anton, Instrument Serif italic (serif_it) (all OFL) |
 | `vendor/gsap.min.js` | GSAP 3.12.5 |
 | `setup_project.sh` | input video -> ready project folder |
 | `render.sh` | render + mix + mux |

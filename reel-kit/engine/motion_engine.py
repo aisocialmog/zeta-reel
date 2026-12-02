@@ -103,7 +103,7 @@ for i, B in enumerate(P.get('behind', [])):
         n = B['count']; suf = B['text'].replace(str(n), '')
         js(f'(function(){{const o={{v:0}},el=document.getElementById("bhn{i}");tl.fromTo(o,{{v:0}},{{v:{n},duration:0.7,ease:"power3.out",immediateRender:false,onUpdate:()=>el.textContent=Math.round(o.v)+"{suf}"}},{R(bi)});}})();')
     js(f'tl.to("#stage",{{scale:1.08,duration:0.3,ease:"power2.out"}},{R(bi)});')
-    cue('riser', bi, -24, 'end'); cue('boom', bi, -18, 'peak'); cue('flash', bi + 0.05, -26)
+    cue('riser', bi, -24, 'end'); cue('boom', bi, -18, 'peak'); cue('flash', bi + 0.05, -26); cue('counter', bi + 0.02, -26)
 
 # ---------------- KINETIC CAPTIONS ----------------
 for i, C in enumerate(P.get('captions', [])):
@@ -119,13 +119,13 @@ for i, C in enumerate(P.get('captions', [])):
     js(f'tl.set("#c{i}",{{opacity:1}},{R(s)});')
     if C.get('small'): js(f'tl.fromTo("#c{i} .cs",{{opacity:0,y:22,filter:"blur(8px)"}},{{opacity:1,y:0,filter:"blur(0px)",duration:0.28,ease:"expo.out",immediateRender:false}},{R(s)});')
     if C.get('big'):
-        js(f'tl.fromTo("#c{i} .w",{{opacity:0,y:70,scale:1.35,filter:"blur(16px)"}},{{opacity:1,y:0,scale:1,filter:"blur(0px)",duration:0.34,ease:"expo.out",stagger:0.07,immediateRender:false}},{R(tb)});')
+        js(f'tl.fromTo("#c{i} .w",{{opacity:0,y:70,scale:1.35,filter:"blur(16px)",textShadow:"-14px 0 0 rgba(255,40,90,.85), 14px 0 0 rgba(40,200,255,.85)"}},{{opacity:1,y:0,scale:1,filter:"blur(0px)",textShadow:"0px 0 0 rgba(255,40,90,0), 0px 0 0 rgba(40,200,255,0)",duration:0.42,ease:"expo.out",stagger:0.07,immediateRender:false}},{R(tb)});')
         js(f'tl.fromTo("#c{i} .ul",{{scaleX:0}},{{scaleX:1,duration:0.4,ease:"expo.out",immediateRender:false}},{R(tb+0.12)});')
         cue('click', tb, -18); cue('whoosh2', tb - 0.04, -27, 'peak')
         if C.get('count'):
             n = C['count']; w0 = C['big'].split(' ')[0]; suf = w0.replace(str(n), '')
             js(f'(function(){{const o={{v:0}},el=document.querySelector("#c{i} .w");tl.fromTo(o,{{v:0}},{{v:{n},duration:0.6,ease:"power3.out",immediateRender:false,onUpdate:()=>el.textContent=Math.round(o.v)+"{suf}"}},{R(tb)});}})();')
-            cue('tick', tb + 0.15, -24); cue('tick', tb + 0.3, -25); cue('ding', tb + 0.6, -26)
+            cue('counter', tb, -24); cue('ding', tb + 0.6, -26)
     if C.get('script'):
         js(f'tl.fromTo("#c{i} .cc",{{opacity:0,clipPath:"inset(0 100% 0 0)"}},{{opacity:1,clipPath:"inset(0 0% 0 0)",duration:0.42,ease:"power1.out",immediateRender:false}},{R(ts)});'); cue('pen', ts, -27)
     js(f'tl.to("#c{i}",{{opacity:0,y:-24,filter:"blur(8px)",duration:0.14,ease:"power2.in"}},{R(e-0.14)});')
@@ -241,6 +241,51 @@ for i, Pp in enumerate(P.get('papers', [])):
     cam_to(e - 0.4, 0.5, 'power3.inOut', **FULL)
     cue('whoosh', s, -19); cue('pen', s + 0.3, -21); cue('pen', s + 1.0, -22); cue('swoosh', Pp.get('hl_t', s+0.9), -22); cue('whoosh2', e - 0.4, -21)
 
+
+# ---------------- 3D ICONS (AI-generated PNG cut-outs) ----------------
+for i, I in enumerate(P.get('icons', [])):
+    t, o = I['t'], I.get('out', I['t'] + 2.5)
+    HTML.append(f'<img class="ic" id="ic{i}" src="{I["src"]}" style="left:{I["x"]}px;top:{I["y"]}px;width:{I["w"]}px;z-index:{I.get("z",13)}"/>')
+    rot = I.get('rot', -8)
+    js(f'tl.fromTo("#ic{i}",{{opacity:0,scale:0.2,rotationY:-90,rotation:{rot-25},y:120,filter:"blur(14px)"}},{{opacity:1,scale:1,rotationY:0,rotation:{rot},y:0,filter:"blur(0px)",duration:0.6,ease:"expo.out",immediateRender:false}},{R(t)});')
+    js(f'tl.to("#ic{i}",{{y:-26,rotation:{rot+5},duration:{R(max(0.3,o-t-0.6))},ease:"sine.inOut"}},{R(t+0.6)});')
+    if o < DUR - 0.05: js(f'tl.to("#ic{i}",{{opacity:0,scale:0.5,x:{I.get("exit_x",-300)},rotation:{rot-30},filter:"blur(12px)",duration:0.3,ease:"power3.in"}},{R(o)});')
+    cue(I.get('sfx', 'pop'), t, -18); cue('swoosh', t - 0.05, -24)
+
+# ---------------- CHALK SCRIBBLES (hand-drawn circle / arrow / underline) ----------------
+for i, S in enumerate(P.get('scribbles', [])):
+    t, o = S['t'], S['out']; k = S.get('kind', 'circle'); w, h = S['w'], S['h']; col = S.get('color', '#ffffff')
+    if k == 'circle':
+        d = f'M{w*0.55},{h*0.06} C{w*0.95},{h*0.02} {w*1.0},{h*0.62} {w*0.62},{h*0.94} C{w*0.3},{h*1.04} {w*0.0},{h*0.8} {w*0.03},{h*0.45} C{w*0.06},{h*0.12} {w*0.42},{h*0.0} {w*0.78},{h*0.12}'
+    elif k == 'arrow':
+        d = f'M{w*0.02},{h*0.9} C{w*0.3},{h*0.85} {w*0.55},{h*0.6} {w*0.92},{h*0.12} M{w*0.7},{h*0.1} L{w*0.93},{h*0.1} L{w*0.9},{h*0.34}'
+    else:
+        d = f'M{w*0.02},{h*0.6} C{w*0.3},{h*0.3} {w*0.65},{h*0.8} {w*0.98},{h*0.4}'
+    HTML.append(f'<svg class="scr" id="scr{i}" style="left:{S["x"]}px;top:{S["y"]}px;width:{w}px;height:{h}px;transform:rotate({S.get("rot",0)}deg)" viewBox="0 0 {w} {h}">'
+                f'<path d="{d}" fill="none" stroke="{col}" stroke-width="{S.get("sw",9)}" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>')
+    js(f'tl.set("#scr{i}",{{opacity:1}},{R(t)});tl.to("#scr{i} path",{{strokeDashoffset:0,duration:{S.get("draw",0.45)},ease:"power2.inOut"}},{R(t)});tl.to("#scr{i}",{{opacity:0,duration:0.15}},{R(o)});')
+    cue('pen', t, -22)
+
+# ---------------- FIGMA-STYLE SELECTION BOX + CURSOR CLICK ----------------
+for i, S in enumerate(P.get('selects', [])):
+    t, o = S['t'], S['out']
+    HTML.append(f'<div class="sel" id="sel{i}" style="left:{S["x"]}px;top:{S["y"]}px;width:{S["w"]}px;height:{S["h"]}px"><i></i><i></i><i></i><i></i>'
+                f'<span class="sll">{S.get("label","")}</span></div>'
+                f'<svg class="cur" id="cur{i}" viewBox="0 0 40 40" style="left:{S["x"]+S["w"]-10}px;top:{S["y"]+S["h"]-10}px"><path d="M4,3 L34,17 L20,21 L14,35 Z" fill="#fff" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/></svg>')
+    js(f'tl.fromTo("#sel{i}",{{opacity:0,scale:1.15}},{{opacity:1,scale:1,duration:0.3,ease:"expo.out",immediateRender:false}},{R(t)});')
+    js(f'tl.fromTo("#cur{i}",{{opacity:0,x:260,y:220}},{{opacity:1,x:0,y:0,duration:0.55,ease:"power3.out",immediateRender:false}},{R(t-0.15)});')
+    js(f'tl.to("#cur{i}",{{scale:0.8,duration:0.08,yoyo:true,repeat:1}},{R(t+0.42)});tl.to("#sel{i}",{{backgroundColor:"{AC}33",duration:0.12}},{R(t+0.45)});')
+    js(f'tl.to(["#sel{i}","#cur{i}"],{{opacity:0,duration:0.18}},{R(o)});')
+    cue('click', t + 0.45, -16); cue('swoosh', t - 0.15, -26)
+
+# ---------------- DEPTH-OF-FIELD FLOATING NUMBERS ----------------
+for i, D in enumerate(P.get('depthnums', [])):
+    s, e = D['s'], D['e']
+    for j, (txt, x, y, sz, bl) in enumerate(D['items']):
+        HTML.append(f'<div class="dn" id="dn{i}_{j}" style="left:{x}px;top:{y}px;font-size:{sz}px;filter:blur({bl}px)">{txt}</div>')
+        js(f'tl.fromTo("#dn{i}_{j}",{{opacity:0,y:60}},{{opacity:{D.get("op",0.55)},y:0,duration:0.5,ease:"expo.out",immediateRender:false}},{R(s+j*0.08)});'
+           f'tl.to("#dn{i}_{j}",{{y:-40-{j*12},duration:{R(e-s-0.5)},ease:"none"}},{R(s+0.5)});tl.to("#dn{i}_{j}",{{opacity:0,duration:0.2}},{R(e-0.2)});')
+
 # ---------------- punches, drift, leaks ----------------
 for t, z in P.get('punches', []): js(f'tl.to("#stage",{{scale:{z},duration:0.3,ease:"power2.out"}},{R(t)});')
 for t in P.get('leaks', []): leak(t)
@@ -253,7 +298,16 @@ js(P.get('extra_js', ''))
 for c in P.get('extra_cues', []): cue(*c)
 
 sl = ''.join(f'<i class="sl" id="sl{i}"></i>' for i in range(7))
-css = f'''@font-face{{font-family:POP;src:url(assets/inter600.woff2);font-weight:400 600}}@font-face{{font-family:POP;src:url(assets/inter800.woff2);font-weight:700 900}}
+css = f'''@font-face{{font-family:SER;src:url(assets/serif_it.woff2);font-style:italic}}
+.ic{{position:absolute;opacity:0;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45));transform-origin:50% 60%}}
+.scr{{position:absolute;z-index:15;opacity:0;overflow:visible;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4))}}
+.sel{{position:absolute;z-index:16;opacity:0;border:3px dashed {AC};border-radius:6px}}
+.sel i{{position:absolute;width:18px;height:18px;background:#fff;border:3px solid {AC};border-radius:3px}}
+.sel i:nth-child(1){{left:-11px;top:-11px}}.sel i:nth-child(2){{right:-11px;top:-11px}}.sel i:nth-child(3){{left:-11px;bottom:-11px}}.sel i:nth-child(4){{right:-11px;bottom:-11px}}
+.sll{{position:absolute;left:-3px;bottom:-52px;font:700 24px POP;color:{INK};background:{AC};padding:6px 12px;border-radius:6px}}
+.cur{{position:absolute;z-index:17;width:64px;height:64px;opacity:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5));transform-origin:20% 20%}}
+.dn{{position:absolute;z-index:13;opacity:0;font-family:ANT;color:#fff;white-space:nowrap;text-shadow:0 0 30px {AC}}}
+@font-face{{font-family:POP;src:url(assets/inter600.woff2);font-weight:400 600}}@font-face{{font-family:POP;src:url(assets/inter800.woff2);font-weight:700 900}}
 @font-face{{font-family:SCR;src:url(assets/script.woff2)}}@font-face{{font-family:ANT;src:url(assets/anton.woff2)}}
 *{{margin:0;padding:0;box-sizing:border-box}}html,body{{width:1080px;height:1920px;overflow:hidden;background:#000}}
 #root{{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:POP}}
@@ -277,12 +331,12 @@ video.v{{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:co
 .bh{{position:absolute;left:0;top:70px;width:1080px;text-align:center;z-index:2;opacity:0;font:400 250px/1 ANT;color:#fff;white-space:nowrap;letter-spacing:2px;
 text-shadow:0 18px 60px rgba(0,0,0,.45)}} .bh span{{background:linear-gradient(180deg,#fff 40%,{AC});-webkit-background-clip:text;background-clip:text;color:transparent}}
 .pw{{position:absolute;inset:0;z-index:3}}
-.cap{{position:absolute;left:0;top:1110px;width:1080px;text-align:center;z-index:14;opacity:0}}
-.cs{{font:600 42px POP;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65)}}
+.cap{{position:absolute;left:0;top:1110px;width:1080px;text-align:center;z-index:14;opacity:0}} .cap:before{{content:'';position:absolute;left:140px;top:-40px;width:800px;height:420px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.42),rgba(0,0,0,0));z-index:-1}}
+.cs{{font:600 42px POP;color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.65)}} .cs em{{font:italic 400 60px SER;color:#fff;text-shadow:0 0 3px #000,0 4px 18px rgba(0,0,0,.9),0 0 26px {AC}aa}}
 .cb{{font:400 140px/1 ANT;color:#fff;white-space:nowrap;margin-top:6px;filter:drop-shadow(0 8px 20px rgba(0,0,0,.5))}}
 .cb .w{{display:inline-block}} .cb .w.a{{color:{AC}}}
 .ul{{display:block;margin:14px auto 0;width:220px;height:12px;border-radius:4px;background:{AC};transform-origin:50% 50%;box-shadow:0 0 24px {AC}88}}
-.cc{{font:700 70px SCR;color:{AC};margin-top:2px;text-shadow:0 4px 14px rgba(0,0,0,.7)}}
+.cc{{font:italic 400 84px/1 SER;color:{AC};margin-top:4px;text-shadow:0 0 3px #0a1a0c,0 3px 16px rgba(0,0,0,.95),0 0 28px {AC}88}}
 .wipe{{position:absolute;top:-200px;left:0;width:900px;height:2400px;z-index:20;transform:skewX(-14deg);
 background:linear-gradient(90deg,{AC}00,{AC} 18%,{AC} 70%,#ffffff 86%,{AC}00);filter:blur(6px)}}
 .chp{{position:absolute;left:0;top:1030px;width:1080px;text-align:center;z-index:15;opacity:0}}

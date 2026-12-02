@@ -17,7 +17,11 @@ def get(n):
     if n in cache: return cache[n]
     for ext in ('.wav', '.mp3'):
         p = os.path.join(a.sfx, n + ext)
-        if os.path.exists(p): x = load(p); x /= (np.abs(x).max() + 1e-9); cache[n] = x; return x
+        if os.path.exists(p):
+            x = load(p); e = env(x, int(.004 * SR)); nz = np.where(e > e.max() * 0.03)[0]
+            if len(nz): x = x[nz[0]:]
+            f = int(.03 * SR); x[-f:] *= np.linspace(1, 0, f)[:, None]
+            x /= (np.abs(x).max() + 1e-9); cache[n] = x; return x
     print('missing sfx', n); cache[n] = None; return None
 last = {}
 for n, t, db, al in json.load(open(a.cues)):
@@ -25,7 +29,7 @@ for n, t, db, al in json.load(open(a.cues)):
     last[n] = t; x = get(n)
     if x is None: continue
     x = x * 10 ** ((db + a.sfx_gain) / 20)
-    off = int(np.argmax(env(x, int(.01 * SR)))) if al == 'peak' else (len(x) if al == 'end' else 0)
+    off = int(np.argmax(env(x, int(.01 * SR)))) if al == 'peak' else (int(np.argmax(env(x, int(.01 * SR)))) if al == 'end' else 0)
     i = int(t * SR) - off
     if i < 0: x = x[-i:]; i = 0
     x = x[:max(0, N - i)]; mix[i:i + len(x)] += x
