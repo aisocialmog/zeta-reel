@@ -1,0 +1,444 @@
+{
+ "palette": "nishant",
+ "duration": 70.15,
+ "base": "assets/base.mp4",
+ "hook": {
+  "emojis": [
+   "📚",
+   "💯",
+   "✍️",
+   "🤔"
+  ],
+  "snap": 0.92,
+  "big": "100/100",
+  "big_in": 1.07,
+  "big_out": 3.25,
+  "cutout": true,
+  "cutout_len": 3.45
+ },
+ "groups": [
+  {
+   "s": 0.05,
+   "e": 1.0,
+   "small": "Class 10 SST me"
+  },
+  {
+   "s": 1.78,
+   "e": 2.58,
+   "small": "score karna"
+  },
+  {
+   "s": 2.58,
+   "e": 3.44,
+   "big": "BAHUT EASY",
+   "tb": 2.62,
+   "script": "hai",
+   "ts": 3.01
+  },
+  {
+   "s": 3.44,
+   "e": 5.77,
+   "small": "mere khud SST me",
+   "big": "100 MARKS 💯",
+   "tb": 4.44,
+   "script": "aaye the",
+   "ts": 4.94
+  },
+  {
+   "s": 7.13,
+   "e": 9.54,
+   "small": "toh bas ye",
+   "big": "STRATEGY",
+   "tb": 7.58,
+   "script": "follow karo",
+   "ts": 7.96
+  },
+  {
+   "s": 9.59,
+   "e": 11.13,
+   "small": "ab tumhare paas",
+   "big": "3 MONTHS",
+   "tb": 10.38
+  },
+  {
+   "s": 17.25,
+   "e": 20.12,
+   "small": "aaj se SST daily",
+   "big": "1–1.5 GHANTA ⏰",
+   "tb": 18.52
+  },
+  {
+   "s": 20.18,
+   "e": 22.19,
+   "small": "sabse pehle",
+   "big": "ONE SHOT",
+   "tb": 20.76,
+   "script": "se samjho",
+   "ts": 21.54
+  },
+  {
+   "s": 22.19,
+   "e": 23.33,
+   "small": "proper",
+   "big": "NOTES ✍️",
+   "tb": 22.46
+  },
+  {
+   "s": 23.33,
+   "e": 26.12,
+   "small": "NCERT ke questions",
+   "big": "FINGERTIPS",
+   "tb": 25.26,
+   "script": "pe karlo",
+   "ts": 25.61
+  },
+  {
+   "s": 26.12,
+   "e": 27.46,
+   "small": "aur NCERT ke baad"
+  },
+  {
+   "s": 27.46,
+   "e": 29.21,
+   "small": "last 3 years ke",
+   "big": "PYQs 📝",
+   "tb": 28.44
+  },
+  {
+   "s": 29.21,
+   "e": 30.98,
+   "small": "CBSE ka ye",
+   "big": "RESOURCE",
+   "tb": 30.14,
+   "script": "zaroor karna",
+   "ts": 30.42
+  },
+  {
+   "s": 30.99,
+   "e": 33.71,
+   "small": "syllabus complete hone ke baad",
+   "big": "SQP",
+   "tb": 32.5,
+   "script": "lagana hai",
+   "ts": 33.23
+  },
+  {
+   "s": 33.74,
+   "e": 36.55,
+   "small": "SST me",
+   "big": "NEXT TOPPER",
+   "tb": 34.58,
+   "script": "ke SQP",
+   "ts": 35.17
+  },
+  {
+   "s": 36.59,
+   "e": 40.07,
+   "small": "har chapter ke",
+   "big": "MIND MAPS 🧠",
+   "tb": 38.28
+  },
+  {
+   "s": 40.07,
+   "e": 42.06,
+   "small": "latest",
+   "big": "CBSE SQP",
+   "tb": 40.33,
+   "script": "bhi milenge",
+   "ts": 41.06
+  },
+  {
+   "s": 49.02,
+   "e": 52.64,
+   "small": "har SQP ka",
+   "big": "SOLUTION ✅",
+   "tb": 50.64,
+   "script": "same book me",
+   "ts": 51.82
+  },
+  {
+   "s": 59.86,
+   "e": 63.01,
+   "small": "practice ke liye",
+   "big": "PERFECT BOOK",
+   "tb": 61.58,
+   "script": "& sufficient",
+   "ts": 62.32
+  },
+  {
+   "s": 63.02,
+   "e": 65.68,
+   "small": "comment karo",
+   "big": "“SQP” 💬",
+   "tb": 63.64,
+   "script": "link DM me",
+   "ts": 64.88
+  },
+  {
+   "s": 65.72,
+   "e": 70.15,
+   "small": "revision kaise karna hai",
+   "big": "PINNED 📌",
+   "tb": 69.02,
+   "script": "comment me",
+   "ts": 69.21
+  }
+ ],
+ "broll": [
+  {
+   "src": "assets/b1.mp4",
+   "start": 20.18,
+   "end": 22.19,
+   "note": ""
+  },
+  {
+   "src": "assets/b2.mp4",
+   "start": 22.19,
+   "end": 23.33,
+   "note": ""
+  },
+  {
+   "src": "assets/b3.mp4",
+   "start": 23.33,
+   "end": 26.12,
+   "note": ""
+  },
+  {
+   "src": "assets/b4.mp4",
+   "start": 27.46,
+   "end": 29.21,
+   "note": ""
+  },
+  {
+   "src": "assets/b5.mp4",
+   "start": 29.21,
+   "end": 30.98,
+   "note": ""
+  },
+  {
+   "src": "assets/b6.mp4",
+   "start": 34.53,
+   "end": 36.53,
+   "note": ""
+  },
+  {
+   "src": "assets/b7.mp4",
+   "start": 36.56,
+   "end": 40.07,
+   "note": ""
+  },
+  {
+   "src": "assets/b8.mp4",
+   "start": 40.07,
+   "end": 42.06,
+   "note": ""
+  },
+  {
+   "src": "assets/b9.mp4",
+   "start": 42.06,
+   "end": 49.02,
+   "note": ""
+  },
+  {
+   "src": "assets/b10.mp4",
+   "start": 49.02,
+   "end": 52.69,
+   "note": ""
+  },
+  {
+   "src": "assets/b12.mp4",
+   "start": 58.76,
+   "end": 59.86,
+   "note": ""
+  }
+ ],
+ "scenes": [
+  {
+   "type": "ruler",
+   "start": 5.77,
+   "end": 7.2,
+   "lead": "sirf last ke",
+   "labels": [
+    "AUG",
+    "SEP",
+    "OCT",
+    "NOV",
+    "DEC",
+    "JAN",
+    "FEB"
+   ],
+   "on": [
+    "NOV",
+    "DEC",
+    "JAN"
+   ],
+   "hl": "3 MONTHS 🔥"
+  },
+  {
+   "type": "cards",
+   "start": 11.13,
+   "end": 17.37,
+   "title": "3 month plan",
+   "footer": "📸 screenshot le lo",
+   "cards": [
+    {
+     "t": 11.28,
+     "kicker": "MONTH 1",
+     "header": "NOVEMBER",
+     "items": [
+      "<b>History</b> – The Rise of Nationalism in Europe",
+      "<b>Geography</b> – Resources and Development",
+      "<b>Political Science</b> – Power Sharing",
+      "<b>Economics</b> – Development",
+      "<b>History</b> – Nationalism in India",
+      "<b>Geography</b> – Forest and Wildlife Resources",
+      "<b>Political Science</b> – Federalism",
+      "<b>Economics</b> – Sectors of the Indian Economy"
+     ]
+    },
+    {
+     "t": 12.92,
+     "kicker": "MONTH 2",
+     "header": "DECEMBER",
+     "items": [
+      "<b>History</b> – The Making of a Global World",
+      "<b>Geography</b> – Water Resources",
+      "<b>Political Science</b> – Gender, Religion and Caste",
+      "<b>Economics</b> – Money and Credit",
+      "<b>History</b> – Print Culture and the Modern World",
+      "<b>Geography</b> – Agriculture",
+      "<b>Political Science</b> – Political Parties",
+      "<b>Economics</b> – Globalisation and the Indian Economy"
+     ]
+    },
+    {
+     "t": 14.33,
+     "kicker": "MONTH 3",
+     "header": "JANUARY",
+     "items": [
+      "<b>History</b> – The Age of Industrialisation",
+      "<b>Geography</b> – Minerals and Energy Resources",
+      "<b>Political Science</b> – Outcomes of Democracy",
+      "<b>Geography</b> – Manufacturing Industries",
+      "<b>Geography</b> – Lifelines of National Economy",
+      "<b>Economics</b> – Consumer Rights",
+      "<b>History</b> – Nationalism in India",
+      "<b>Geography</b> – Forest and Wildlife Resources"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "roadmap",
+   "start": 20.18,
+   "end": 36.5,
+   "steps": [
+    {
+     "label": "ONE SHOT",
+     "t": 20.76
+    },
+    {
+     "label": "NOTES",
+     "t": 22.46
+    },
+    {
+     "label": "NCERT",
+     "t": 23.54
+    },
+    {
+     "label": "PYQ",
+     "t": 28.44
+    },
+    {
+     "label": "CBSE",
+     "t": 29.22
+    },
+    {
+     "label": "SQP",
+     "t": 32.5
+    }
+   ]
+  },
+  {
+   "type": "levels",
+   "start": 42.15,
+   "end": 49.01,
+   "title": "3 levels",
+   "items": [
+    {
+     "name": "Foundation",
+     "tag": "easy",
+     "t": 43.92
+    },
+    {
+     "name": "Core",
+     "tag": "medium",
+     "t": 45.34
+    },
+    {
+     "name": "Achievers",
+     "tag": "tough",
+     "t": 47.26
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "start": 52.69,
+   "end": 58.79,
+   "title": "competency based Qs",
+   "bars": [
+    {
+     "label": "Board exam",
+     "value": 50,
+     "text": "50%",
+     "t": 53.68
+    },
+    {
+     "label": "Next Topper SQP",
+     "value": 75,
+     "text": "75% 🔥",
+     "t": 57.62
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "start": 63.64,
+   "end": 65.76,
+   "image": "assets/cover.jpg",
+   "text": "link DM me 📩"
+  }
+ ],
+ "glows": [
+  {
+   "t": 9.59,
+   "kind": "accent"
+  },
+  {
+   "t": 17.25,
+   "kind": "soft"
+  },
+  {
+   "t": 30.99,
+   "kind": "accent"
+  },
+  {
+   "t": 59.86,
+   "kind": "soft"
+  },
+  {
+   "t": 63.02,
+   "kind": "accent"
+  },
+  {
+   "t": 65.72,
+   "kind": "soft"
+  }
+ ],
+ "orbs": [
+  3.44,
+  20.18,
+  36.56
+ ]
+}

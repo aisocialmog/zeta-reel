@@ -1,0 +1,292 @@
+{
+"palette": "nishant",
+"duration": 45.19,
+"base": "assets/base.mp4",
+"hook": {
+"emojis": [],
+"snap": 1.3,
+"big": "<span style='font-size:300px;white-space:nowrap'>95%+</span>",
+"big_in": 2.85,
+"big_out": 3.55,
+"cutout": true,
+"cutout_len": 3.6
+},
+"extra_css": "#ab{position:absolute;left:60px;top:560px;width:960px;height:720px;z-index:20;border-radius:36px;overflow:hidden;\nbox-shadow:0 36px 70px rgba(0,0,0,.5);border:3px solid rgba(255,255,255,.9);transform-origin:50% 50%}\n#ab img{width:100%;height:100%;object-fit:cover;display:block}\n#ab .sh{position:absolute;top:-300px;left:0;width:160px;height:1400px;transform:rotate(18deg);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.35),rgba(255,255,255,0))}@font-face{font-family:ANT;src:url(assets/anton.woff2)}\n.g1{display:none!important}\n.grp{left:0!important;width:1080px!important;text-align:center!important;top:1110px!important}\n.gs{font:600 40px INT!important;letter-spacing:0!important;text-shadow:0 2px 10px rgba(0,0,0,.55)!important}\n.gb{font:400 132px/0.98 ANT!important;letter-spacing:.5px!important;background:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;filter:drop-shadow(0 5px 14px rgba(0,0,0,.45))!important;margin-top:4px}\n.ul{margin:12px auto 0!important;transform-origin:50% 50%!important;width:220px!important;height:12px!important;border-radius:3px!important;background:#3DDC5A!important;box-shadow:none!important}\n.gsc{font:700 66px SCR!important;color:#3DDC5A!important;margin-top:6px!important;text-shadow:0 2px 10px rgba(0,0,0,.5)!important}\n#big{font:400 360px ANT!important;letter-spacing:2px!important;top:200px!important}\n.ch{position:absolute;left:0;width:1080px;text-align:center;top:1040px;z-index:7;opacity:0}\n.ch .l{font:600 30px INT;letter-spacing:8px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)}\n.ch .n{font:400 230px/0.9 ANT;color:#3DDC5A;text-shadow:0 8px 24px rgba(0,0,0,.35)}\n#bd{position:absolute;inset:0;z-index:0;opacity:0;background:linear-gradient(180deg,#1b2a57 0%,#16234A 45%,#0c1530 100%)}\n#gl{z-index:1}\n.bn{position:absolute;left:70px;width:940px;top:130px;padding:36px 24px 44px!important;z-index:8;opacity:0;border-radius:34px;\nbackground:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.06));border:1.5px solid rgba(255,255,255,.24);\nbox-shadow:inset 0 1.5px 0 rgba(255,255,255,.35),0 24px 50px rgba(0,0,0,.35);text-align:center;box-sizing:border-box}\n.bn .k{font:600 28px INT;letter-spacing:8px;color:#3DDC5A}\n.bn .t{font:400 112px/1 ANT;color:#fff;margin-top:10px;letter-spacing:.5px}\n.bn .cs{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:26px;padding:0 30px}\n.bn .c{font:700 31px INT;color:#F6F4EE;padding:12px 24px;border-radius:14px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.18);opacity:0}\n.bn .c.h{background:#3DDC5A;color:#16234A;border-color:#3DDC5A}",
+"extra_html": "<div id=\"ab\"><img src=\"assets/abhay.png\"/><div class=\"sh\"></div></div><div class=\"ch\" id=\"ch01\"><div class=\"l\">REASON</div><div class=\"n\">01</div></div><div class=\"ch\" id=\"ch02\"><div class=\"l\">REASON</div><div class=\"n\">02</div></div><div class=\"ch\" id=\"ch03\"><div class=\"l\">REASON</div><div class=\"n\">03</div></div><div id=\"bd\"></div><div class=\"bn\" id=\"bn0\"><div class=\"k\">REASON 01</div><div class=\"t\">SAB EK JAGAH</div><div class=\"cs\"><span class=\"c\" id=\"bn0c0\">LECTURES</span><span class=\"c\" id=\"bn0c1\">NOTES</span><span class=\"c\" id=\"bn0c2\">PRACTICE</span><span class=\"c\" id=\"bn0c3\">REVISION</span><span class=\"c h\" id=\"bn0c4\">STRUCTURED WAY</span></div></div><div class=\"bn\" id=\"bn1\"><div class=\"k\">REASON 02</div><div class=\"t\">BEST FOR REVISION</div><div class=\"cs\"><span class=\"c h\" id=\"bn1c0\">PURA SYLLABUS COMPLETE</span></div></div><div class=\"bn\" id=\"bn2\"><div class=\"k\">80/20 FOCUS</div><div class=\"t\">STRONG PART</div><div class=\"cs\"><span class=\"c\" id=\"bn2c0\">20% TOPICS</span><span class=\"c\" id=\"bn2c1\">80% QUESTIONS</span></div></div><div class=\"bn\" id=\"bn3\"><div class=\"k\">REASON 03</div><div class=\"t\">SUFFICIENT FOR 95%+</div><div class=\"cs\"></div></div>",
+"extra_js": "tl.fromTo(\"#ab\",{scale:1.18,rotation:-3,y:30},{scale:1,rotation:0,y:0,duration:0.55,ease:\"expo.out\",immediateRender:false},0);\ntl.fromTo(\"#ab .sh\",{x:-400},{x:1300,duration:0.85,ease:\"power2.inOut\",immediateRender:false},0.35);\ntl.to(\"#ab\",{x:-1200,rotation:-6,duration:0.3,ease:\"power3.in\"},0.98);\n\ntl.fromTo(\"#ab\",{x:0,y:900,scale:0.72,rotation:0},{y:420,duration:0.5,ease:\"expo.out\",immediateRender:false},43.9);\ntl.fromTo(\"#ab .sh\",{x:-400},{x:1300,duration:0.85,ease:\"power2.inOut\",immediateRender:false},44.3);/*ch*/tl.fromTo(\"#ch01\",{opacity:0,y:60},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},4.58);tl.fromTo(\"#ch01 .n\",{scale:1.25},{scale:1,duration:0.5,ease:\"expo.out\",immediateRender:false},4.58);tl.to(\"#ch01\",{opacity:0,y:-30,duration:0.2,ease:\"power3.in\"},5.22);tl.fromTo(\"#ch02\",{opacity:0,y:60},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},20.32);tl.fromTo(\"#ch02 .n\",{scale:1.25},{scale:1,duration:0.5,ease:\"expo.out\",immediateRender:false},20.32);tl.to(\"#ch02\",{opacity:0,y:-30,duration:0.2,ease:\"power3.in\"},21.18);tl.fromTo(\"#ch03\",{opacity:0,y:60},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},38.28);tl.fromTo(\"#ch03 .n\",{scale:1.25},{scale:1,duration:0.5,ease:\"expo.out\",immediateRender:false},38.28);tl.to(\"#ch03\",{opacity:0,y:-30,duration:0.2,ease:\"power3.in\"},38.9);/*bn*/tl.to(\"#bd\",{opacity:1,duration:0.3,ease:\"power2.out\"},11.4);tl.to(\"#zw\",{scale:0.74,y:390,clipPath:\"inset(0px round 56px)\",duration:0.55,ease:\"power3.inOut\"},11.4);tl.fromTo(\"#bn0\",{opacity:0,y:-70},{opacity:1,y:0,duration:0.5,ease:\"expo.out\",immediateRender:false},11.58);tl.fromTo(\"#bn0 .t\",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},11.700000000000001);tl.fromTo(\"#bn0c0\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"expo.out\",immediateRender:false},11.88);tl.fromTo(\"#bn0c1\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"expo.out\",immediateRender:false},12.44);tl.fromTo(\"#bn0c2\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"expo.out\",immediateRender:false},13.0);tl.fromTo(\"#bn0c3\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"expo.out\",immediateRender:false},13.6);tl.fromTo(\"#bn0c4\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"back.out(1.5)\",immediateRender:false},15.96);tl.to(\"#bn0\",{opacity:0,y:-60,duration:0.35,ease:\"power3.in\"},16.42);tl.to(\"#zw\",{scale:1,y:0,clipPath:\"inset(0px round 0px)\",duration:0.5,ease:\"power3.inOut\"},16.42);tl.to(\"#bd\",{opacity:0,duration:0.3},16.72);tl.to(\"#bd\",{opacity:1,duration:0.3,ease:\"power2.out\"},23.44);tl.to(\"#zw\",{scale:0.74,y:390,clipPath:\"inset(0px round 56px)\",duration:0.55,ease:\"power3.inOut\"},23.44);tl.fromTo(\"#bn1\",{opacity:0,y:-70},{opacity:1,y:0,duration:0.5,ease:\"expo.out\",immediateRender:false},23.62);tl.fromTo(\"#bn1 .t\",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},24.2);tl.fromTo(\"#bn1c0\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"back.out(1.5)\",immediateRender:false},26.66);tl.to(\"#bn1\",{opacity:0,y:-60,duration:0.35,ease:\"power3.in\"},27.62);tl.to(\"#zw\",{scale:1,y:0,clipPath:\"inset(0px round 0px)\",duration:0.5,ease:\"power3.inOut\"},27.62);tl.to(\"#bd\",{opacity:0,duration:0.3},27.919999999999998);tl.to(\"#bd\",{opacity:1,duration:0.3,ease:\"power2.out\"},33.84);tl.to(\"#zw\",{scale:0.74,y:390,clipPath:\"inset(0px round 56px)\",duration:0.55,ease:\"power3.inOut\"},33.84);tl.fromTo(\"#bn2\",{opacity:0,y:-70},{opacity:1,y:0,duration:0.5,ease:\"expo.out\",immediateRender:false},34.02);tl.fromTo(\"#bn2 .t\",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},35.46);tl.fromTo(\"#bn2c0\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"expo.out\",immediateRender:false},34.290000000000006);tl.fromTo(\"#bn2c1\",{opacity:0,y:16,scale:0.92},{opacity:1,y:0,scale:1,duration:0.32,ease:\"expo.out\",immediateRender:false},34.3);tl.to(\"#bn2\",{opacity:0,y:-60,duration:0.35,ease:\"power3.in\"},37.52);tl.to(\"#zw\",{scale:1,y:0,clipPath:\"inset(0px round 0px)\",duration:0.5,ease:\"power3.inOut\"},37.52);tl.to(\"#bd\",{opacity:0,duration:0.3},37.82);tl.to(\"#bd\",{opacity:1,duration:0.3,ease:\"power2.out\"},41.98);tl.to(\"#zw\",{scale:0.74,y:390,clipPath:\"inset(0px round 56px)\",duration:0.55,ease:\"power3.inOut\"},41.98);tl.fromTo(\"#bn3\",{opacity:0,y:-70},{opacity:1,y:0,duration:0.5,ease:\"expo.out\",immediateRender:false},42.16);tl.fromTo(\"#bn3 .t\",{opacity:0,y:24},{opacity:1,y:0,duration:0.4,ease:\"expo.out\",immediateRender:false},42.56);tl.to(\"#bn3\",{opacity:0,y:-60,duration:0.35,ease:\"power3.in\"},43.46);tl.to(\"#zw\",{scale:1,y:0,clipPath:\"inset(0px round 0px)\",duration:0.5,ease:\"power3.inOut\"},43.46);tl.to(\"#bd\",{opacity:0,duration:0.3},43.76);",
+"groups": [
+{
+"s": 1.45,
+"e": 2.75,
+"small": "3 reasons kyun",
+"big": "JOIN KARO",
+"tb": 1.88
+},
+{
+"s": 5.44,
+"e": 8.3,
+"small": "preparation",
+"big": "ACHHI NAHI?",
+"tb": 6.6
+},
+{
+"s": 8.44,
+"e": 11.3,
+"small": "Abhay batch se",
+"big": "45 DAYS",
+"tb": 9.82,
+"script": "pura syllabus cover",
+"ts": 10.58,
+"zoom": 1.1
+},
+{
+"s": 16.86,
+"e": 18.9,
+"small": "kya padhu?",
+"big": "KAHAN SE?",
+"tb": 18.58
+},
+{
+"s": 18.95,
+"e": 20.25,
+"small": "sab",
+"big": "STRUCTURED",
+"tb": 19.3,
+"zoom": 1.1
+},
+{
+"s": 21.38,
+"e": 23.4,
+"small": "preparation",
+"big": "ACHHI HAI?",
+"tb": 22.68,
+"zoom": 1.1
+}
+],
+"broll": [],
+"scenes": [
+{
+"type": "stats",
+"start": 28.1,
+"end": 33.75,
+"title": "80/20 rule",
+"bars": [
+{
+"label": "Topics",
+"value": 20,
+"text": "20%",
+"t": 28.94
+},
+{
+"label": "Questions from them",
+"value": 80,
+"text": "80%",
+"t": 30.32
+}
+]
+},
+{
+"type": "hand",
+"start": 39.12,
+"end": 41.92,
+"text": "last year ke toppers<br/>ne bhi use kiya"
+}
+],
+"glows": [],
+"orbs": [],
+"punches": [
+[
+6.6,
+1.06
+],
+[
+9.82,
+1.14
+],
+[
+22.68,
+1.06
+],
+[
+44.2,
+1.04
+]
+],
+"extra_cues": [
+[
+"pop",
+0.02,
+-16,
+"start"
+],
+[
+"whoosh2",
+4.3,
+-18,
+"start"
+],
+[
+"swoosh2",
+4.58,
+-17,
+"peak"
+],
+[
+"swoosh2",
+20.32,
+-17,
+"peak"
+],
+[
+"swoosh2",
+38.28,
+-17,
+"peak"
+],
+[
+"tick",
+11.88,
+-20,
+"start"
+],
+[
+"tick",
+12.44,
+-20,
+"start"
+],
+[
+"tick",
+13.0,
+-20,
+"start"
+],
+[
+"tick",
+13.6,
+-20,
+"start"
+],
+[
+"ding",
+15.96,
+-24,
+"start"
+],
+[
+"whoosh",
+11.4,
+-20,
+"start"
+],
+[
+"swoosh",
+11.58,
+-22,
+"start"
+],
+[
+"click",
+11.700000000000001,
+-21,
+"start"
+],
+[
+"whoosh2",
+16.42,
+-22,
+"start"
+],
+[
+"ding",
+26.66,
+-24,
+"start"
+],
+[
+"whoosh",
+23.44,
+-20,
+"start"
+],
+[
+"swoosh",
+23.62,
+-22,
+"start"
+],
+[
+"click",
+24.2,
+-21,
+"start"
+],
+[
+"whoosh2",
+27.62,
+-22,
+"start"
+],
+[
+"tick",
+34.290000000000006,
+-20,
+"start"
+],
+[
+"tick",
+34.3,
+-20,
+"start"
+],
+[
+"whoosh",
+33.84,
+-20,
+"start"
+],
+[
+"swoosh",
+34.02,
+-22,
+"start"
+],
+[
+"click",
+35.46,
+-21,
+"start"
+],
+[
+"whoosh2",
+37.52,
+-22,
+"start"
+],
+[
+"whoosh",
+41.98,
+-20,
+"start"
+],
+[
+"swoosh",
+42.16,
+-22,
+"start"
+],
+[
+"click",
+42.56,
+-21,
+"start"
+],
+[
+"whoosh2",
+43.46,
+-22,
+"start"
+]
+],
+"drift": 1.12
+}
