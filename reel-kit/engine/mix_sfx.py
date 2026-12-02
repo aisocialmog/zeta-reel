@@ -18,10 +18,13 @@ def get(n):
     for ext in ('.wav', '.mp3'):
         p = os.path.join(a.sfx, n + ext)
         if os.path.exists(p):
-            x = load(p); e = env(x, int(.004 * SR)); nz = np.where(e > e.max() * 0.03)[0]
-            if len(nz): x = x[nz[0]:]
+            x = load(p)
+            if not n.startswith('bed'):
+                e = env(x, int(.004 * SR)); nz = np.where(e > e.max() * 0.03)[0]
+                if len(nz): x = x[nz[0]:]
             f = int(.03 * SR); x[-f:] *= np.linspace(1, 0, f)[:, None]
-            x /= (np.abs(x).max() + 1e-9); cache[n] = x; return x
+            if not n.startswith('bed'): x /= (np.abs(x).max() + 1e-9)
+            cache[n] = x; return x
     print('missing sfx', n); cache[n] = None; return None
 last = {}
 for n, t, db, al in json.load(open(a.cues)):

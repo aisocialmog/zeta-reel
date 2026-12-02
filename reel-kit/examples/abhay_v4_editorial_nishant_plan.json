@@ -1,0 +1,1148 @@
+{
+ "colors": {
+  "accent": "#3DDC5A",
+  "accent_on_paper": "#1C8F3F",
+  "obs": "#16234A",
+  "paper": "#F1F0E7",
+  "pink": "#16234A"
+ },
+ "duration": 45.19,
+ "base": "assets/base_graded.mp4",
+ "motion_blur": true,
+ "handheld": 1.0,
+ "behind": [
+  {
+   "text": "3",
+   "label": "reasons",
+   "top": 60,
+   "size": 600,
+   "x": -250,
+   "cutout": "assets/personG.webm",
+   "cut_start": 0,
+   "cut_len": 3.6,
+   "in": 0.0,
+   "out": 2.56
+  },
+  {
+   "text": "95%",
+   "label": "agar score karna hai",
+   "top": 40,
+   "size": 400,
+   "count": 95,
+   "count_from": 70,
+   "count_dur": 0.55,
+   "cutout": "assets/personG.webm",
+   "cut_start": 0,
+   "cut_len": 3.6,
+   "in": 2.78,
+   "out": 3.46
+  },
+  {
+   "text": "95%+",
+   "label": "score karne ke liye",
+   "top": 40,
+   "size": 380,
+   "count": 95,
+   "count_from": 60,
+   "count_dur": 0.9,
+   "cutout": "assets/person_endG.webm",
+   "cut_start": 41.7,
+   "cut_len": 3.49,
+   "in": 43.18,
+   "out": 45.19
+  }
+ ],
+ "chapters": [
+  {
+   "t": 4.6,
+   "out": 5.42,
+   "num": "01",
+   "title": "Status // zero prep",
+   "rotY": -4
+  },
+  {
+   "t": 20.44,
+   "out": 21.3,
+   "num": "02",
+   "title": "Mode // revision",
+   "rotY": 4
+  },
+  {
+   "t": 38.24,
+   "out": 38.97,
+   "num": "03",
+   "title": "Proof // toppers",
+   "rotY": -4
+  }
+ ],
+ "captions": [
+  {
+   "t": 0.8,
+   "e": 1.44,
+   "words": [
+    [
+     "tumhe",
+     "",
+     0.8
+    ],
+    [
+     "Abhay",
+     "",
+     1.02
+    ],
+    [
+     "Batch",
+     "",
+     1.28
+    ]
+   ]
+  },
+  {
+   "t": 1.46,
+   "e": 1.86,
+   "words": [
+    [
+     "definitely",
+     "it",
+     1.46
+    ]
+   ]
+  },
+  {
+   "t": 1.88,
+   "e": 2.7,
+   "words": [
+    [
+     "join",
+     "it",
+     1.88
+    ],
+    [
+     "karna",
+     "",
+     2.1
+    ],
+    [
+     "chahiye",
+     "",
+     2.44
+    ]
+   ]
+  },
+  {
+   "t": 3.52,
+   "e": 3.94,
+   "words": [
+    [
+     "score",
+     "it",
+     3.52
+    ]
+   ]
+  },
+  {
+   "t": 3.96,
+   "e": 4.58,
+   "words": [
+    [
+     "karna",
+     "",
+     3.96
+    ],
+    [
+     "hai",
+     "",
+     4.28
+    ]
+   ]
+  },
+  {
+   "t": 5.44,
+   "e": 5.92,
+   "words": [
+    [
+     "toh",
+     "",
+     5.44
+    ],
+    [
+     "agar",
+     "",
+     5.6
+    ],
+    [
+     "ab",
+     "",
+     5.8
+    ]
+   ]
+  },
+  {
+   "t": 5.94,
+   "e": 6.24,
+   "words": [
+    [
+     "tak",
+     "",
+     5.94
+    ],
+    [
+     "tumhari",
+     "",
+     6.0
+    ]
+   ]
+  },
+  {
+   "t": 6.26,
+   "e": 7.1,
+   "words": [
+    [
+     "preparation",
+     "",
+     6.26
+    ],
+    [
+     "acchi",
+     "",
+     6.6
+    ],
+    [
+     "nahi",
+     "it acc",
+     6.86
+    ]
+   ]
+  },
+  {
+   "t": 7.12,
+   "e": 7.5,
+   "words": [
+    [
+     "rahi",
+     "",
+     7.12
+    ],
+    [
+     "ya",
+     "",
+     7.26
+    ],
+    [
+     "ab",
+     "",
+     7.4
+    ]
+   ]
+  },
+  {
+   "t": 7.52,
+   "e": 7.96,
+   "words": [
+    [
+     "tak",
+     "",
+     7.52
+    ],
+    [
+     "kuch",
+     "",
+     7.64
+    ],
+    [
+     "nahi",
+     "",
+     7.84
+    ]
+   ]
+  },
+  {
+   "t": 16.9,
+   "e": 17.44,
+   "words": [
+    [
+     "jisse",
+     "",
+     16.9
+    ],
+    [
+     "tumhe",
+     "",
+     17.12
+    ],
+    [
+     "ye",
+     "",
+     17.34
+    ]
+   ]
+  },
+  {
+   "t": 17.46,
+   "e": 17.8,
+   "words": [
+    [
+     "sochna",
+     "",
+     17.46
+    ]
+   ]
+  },
+  {
+   "t": 17.82,
+   "e": 18.02,
+   "words": [
+    [
+     "nahi",
+     "",
+     17.82
+    ],
+    [
+     "padega",
+     "",
+     17.9
+    ]
+   ]
+  },
+  {
+   "t": 21.32,
+   "e": 21.84,
+   "words": [
+    [
+     "agar",
+     "",
+     21.32
+    ],
+    [
+     "tumhari",
+     "",
+     21.56
+    ]
+   ]
+  },
+  {
+   "t": 21.86,
+   "e": 22.4,
+   "words": [
+    [
+     "preparation",
+     "",
+     21.86
+    ],
+    [
+     "ab",
+     "",
+     22.18
+    ],
+    [
+     "tak",
+     "",
+     22.3
+    ]
+   ]
+  },
+  {
+   "t": 22.42,
+   "e": 23.06,
+   "words": [
+    [
+     "bahut",
+     "",
+     22.42
+    ],
+    [
+     "acchi",
+     "",
+     22.72
+    ],
+    [
+     "rahi",
+     "",
+     22.92
+    ]
+   ]
+  },
+  {
+   "t": 23.08,
+   "e": 23.48,
+   "words": [
+    [
+     "hai",
+     "",
+     23.08
+    ]
+   ]
+  },
+  {
+   "t": 23.5,
+   "e": 23.94,
+   "words": [
+    [
+     "toh",
+     "",
+     23.5
+    ],
+    [
+     "revision",
+     "it",
+     23.56
+    ]
+   ]
+  },
+  {
+   "t": 23.96,
+   "e": 24.44,
+   "words": [
+    [
+     "ke",
+     "",
+     23.96
+    ],
+    [
+     "liye",
+     "",
+     24.08
+    ],
+    [
+     "Abhay",
+     "",
+     24.2
+    ]
+   ]
+  },
+  {
+   "t": 24.46,
+   "e": 25.1,
+   "words": [
+    [
+     "Batch",
+     "",
+     24.46
+    ],
+    [
+     "best",
+     "it acc",
+     24.6
+    ],
+    [
+     "hai",
+     "",
+     24.92
+    ]
+   ]
+  },
+  {
+   "t": 25.12,
+   "e": 25.74,
+   "words": [
+    [
+     "waise",
+     "",
+     25.12
+    ],
+    [
+     "toh",
+     "",
+     25.38
+    ],
+    [
+     "Abhay",
+     "",
+     25.5
+    ]
+   ]
+  },
+  {
+   "t": 25.76,
+   "e": 26.28,
+   "words": [
+    [
+     "Batch",
+     "",
+     25.76
+    ],
+    [
+     "mein",
+     "",
+     25.92
+    ],
+    [
+     "poora",
+     "",
+     26.04
+    ]
+   ]
+  },
+  {
+   "t": 26.3,
+   "e": 26.64,
+   "words": [
+    [
+     "syllabus",
+     "",
+     26.3
+    ]
+   ]
+  },
+  {
+   "t": 26.66,
+   "e": 27.56,
+   "words": [
+    [
+     "complete",
+     "it",
+     26.66
+    ],
+    [
+     "karaya",
+     "",
+     26.98
+    ],
+    [
+     "jaata",
+     "",
+     27.24
+    ]
+   ]
+  },
+  {
+   "t": 33.82,
+   "e": 34.58,
+   "words": [
+    [
+     "taaki",
+     "",
+     33.82
+    ],
+    [
+     "woh",
+     "",
+     34.12
+    ],
+    [
+     "topic",
+     "",
+     34.24
+    ]
+   ]
+  },
+  {
+   "t": 34.6,
+   "e": 35.28,
+   "words": [
+    [
+     "tumhare",
+     "",
+     34.6
+    ],
+    [
+     "syllabus",
+     "",
+     34.94
+    ]
+   ]
+  },
+  {
+   "t": 35.3,
+   "e": 35.9,
+   "words": [
+    [
+     "ka",
+     "",
+     35.3
+    ],
+    [
+     "strong",
+     "it acc",
+     35.44
+    ],
+    [
+     "part",
+     "it acc",
+     35.76
+    ]
+   ]
+  },
+  {
+   "t": 35.92,
+   "e": 36.66,
+   "words": [
+    [
+     "ban",
+     "",
+     35.92
+    ],
+    [
+     "jaaye",
+     "",
+     36.14
+    ]
+   ]
+  },
+  {
+   "t": 36.68,
+   "e": 37.18,
+   "words": [
+    [
+     "toh",
+     "",
+     36.68
+    ],
+    [
+     "revision",
+     "it",
+     36.86
+    ]
+   ]
+  },
+  {
+   "t": 37.2,
+   "e": 37.88,
+   "words": [
+    [
+     "ke",
+     "",
+     37.2
+    ],
+    [
+     "liye",
+     "",
+     37.34
+    ],
+    [
+     "best",
+     "it acc",
+     37.44
+    ]
+   ]
+  },
+  {
+   "t": 37.9,
+   "e": 38.22,
+   "words": [
+    [
+     "hai",
+     "",
+     37.9
+    ]
+   ]
+  },
+  {
+   "t": 41.88,
+   "e": 42.32,
+   "words": [
+    [
+     "matlab",
+     "",
+     41.88
+    ]
+   ]
+  },
+  {
+   "t": 42.34,
+   "e": 43.04,
+   "words": [
+    [
+     "Batch",
+     "",
+     42.34
+    ],
+    [
+     "sufficient",
+     "it acc",
+     42.58
+    ]
+   ]
+  },
+  {
+   "t": 43.74,
+   "e": 44.2,
+   "words": [
+    [
+     "plus",
+     "",
+     43.74
+    ]
+   ]
+  },
+  {
+   "t": 44.22,
+   "e": 45.17,
+   "words": [
+    [
+     "score",
+     "it",
+     44.22
+    ],
+    [
+     "karne",
+     "",
+     44.5
+    ],
+    [
+     "ke liye",
+     "",
+     44.8
+    ]
+   ]
+  }
+ ],
+ "plates": [
+  {
+   "start": 8.4,
+   "end": 11.42,
+   "tone": "paper",
+   "bg": "#f1f0e8",
+   "sweep": 9.9,
+   "objects": [
+    {
+     "src": "assets/gen2_calendar_45.png",
+     "x": 40,
+     "y": 380,
+     "w": 1000,
+     "t": 8.45,
+     "drift": 18
+    }
+   ],
+   "texts": [
+    {
+     "y": 300,
+     "html": "<span class=\"lbl\">Reason 01 &nbsp;//&nbsp; Abhay Batch</span>",
+     "anim": "fade",
+     "t": 8.5
+    },
+    {
+     "y": 1380,
+     "cls": "disp",
+     "t": 9.82,
+     "html": "<span class=\"m\"><span class=\"ln\"><em>45</em> days mein.</span></span>",
+     "sfx": "thump"
+    },
+    {
+     "y": 1530,
+     "cls": "body",
+     "t": 10.58,
+     "anim": "fade",
+     "html": "Pura syllabus cover."
+    }
+   ]
+  },
+  {
+   "start": 11.42,
+   "end": 16.45,
+   "tone": "paper",
+   "bg": "#f1f0e8",
+   "sweep": 14.4,
+   "objects": [
+    {
+     "src": "assets/gen2_all_in_one.png",
+     "x": 40,
+     "y": 330,
+     "w": 1000,
+     "t": 11.45,
+     "drift": 14
+    }
+   ],
+   "texts": [
+    {
+     "y": 300,
+     "html": "<span class=\"lbl\">Sab kuch &nbsp;//&nbsp; ek jagah</span>",
+     "anim": "fade",
+     "t": 11.5
+    },
+    {
+     "x": 90,
+     "y": 1350,
+     "w": 420,
+     "cls": "lbl",
+     "t": 11.88,
+     "anim": "fade",
+     "html": "01&nbsp; Lectures",
+     "sfx": "tick"
+    },
+    {
+     "x": 560,
+     "y": 1350,
+     "w": 420,
+     "cls": "lbl",
+     "t": 12.44,
+     "anim": "fade",
+     "html": "02&nbsp; Notes",
+     "sfx": "tick"
+    },
+    {
+     "x": 90,
+     "y": 1400,
+     "w": 420,
+     "cls": "lbl",
+     "t": 12.92,
+     "anim": "fade",
+     "html": "03&nbsp; Practice",
+     "sfx": "tick"
+    },
+    {
+     "x": 560,
+     "y": 1400,
+     "w": 420,
+     "cls": "lbl",
+     "t": 13.58,
+     "anim": "fade",
+     "html": "04&nbsp; Revision",
+     "sfx": "tick"
+    },
+    {
+     "x": 90,
+     "y": 1450,
+     "w": 420,
+     "cls": "lbl",
+     "t": 13.96,
+     "anim": "fade",
+     "html": "05&nbsp; Resources",
+     "sfx": "tick"
+    },
+    {
+     "y": 1530,
+     "cls": "disp",
+     "style": "font-size:112px",
+     "t": 15.96,
+     "html": "<span class=\"m\"><span class=\"ln\">Ek <em>structured</em> way.</span></span>"
+    }
+   ]
+  },
+  {
+   "start": 18.28,
+   "end": 20.4,
+   "tone": "obsidian",
+   "bg": "#1a2b4f",
+   "sweep": 19.9,
+   "objects": [
+    {
+     "src": "assets/gen2_confusion_to_path.png",
+     "x": 0,
+     "y": 640,
+     "w": 1080,
+     "t": 18.3,
+     "drift": 20
+    }
+   ],
+   "texts": [
+    {
+     "y": 300,
+     "cls": "disp",
+     "style": "font-size:120px",
+     "t": 18.34,
+     "html": "<span class=\"m\"><span class=\"ln\">Kisse?</span></span>"
+    },
+    {
+     "y": 420,
+     "cls": "disp",
+     "style": "font-size:120px",
+     "t": 19.1,
+     "html": "<span class=\"m\"><span class=\"ln\">Kya?</span></span>"
+    },
+    {
+     "y": 540,
+     "cls": "disp",
+     "style": "font-size:120px",
+     "t": 19.88,
+     "html": "<span class=\"m\"><span class=\"ln\"><em>Kahan se?</em></span></span>"
+    }
+   ]
+  },
+  {
+   "start": 27.95,
+   "end": 33.8,
+   "tone": "obsidian",
+   "bg": "#16234A",
+   "sweep": 32.3,
+   "objects": [
+    {
+     "src": "assets/gen2_pareto_80_20.png",
+     "x": 60,
+     "y": 700,
+     "w": 960,
+     "t": 28.0,
+     "drift": 22,
+     "push": [
+      32.3,
+      1.22
+     ]
+    }
+   ],
+   "texts": [
+    {
+     "y": 260,
+     "html": "<span class=\"lbl\">The 80/20 rule</span>",
+     "anim": "fade",
+     "t": 28.05
+    },
+    {
+     "x": 80,
+     "y": 330,
+     "w": 470,
+     "cls": "huge",
+     "t": 28.94,
+     "count": [
+      0,
+      20
+     ],
+     "count_dur": 0.6,
+     "html": "<span class=\"m\"><span class=\"ln\"><em><span class=\"num\">20</span>%</em></span></span>",
+     "sfx": "thump"
+    },
+    {
+     "x": 90,
+     "y": 610,
+     "w": 430,
+     "cls": "body",
+     "t": 29.52,
+     "anim": "fade",
+     "html": "topics"
+    },
+    {
+     "x": 540,
+     "y": 330,
+     "w": 470,
+     "cls": "huge",
+     "t": 30.3,
+     "count": [
+      0,
+      80
+     ],
+     "count_dur": 0.7,
+     "html": "<span class=\"m\"><span class=\"ln\"><span class=\"num\">80</span>%</span></span>",
+     "sfx": "thump"
+    },
+    {
+     "x": 550,
+     "y": 610,
+     "w": 430,
+     "cls": "body",
+     "t": 30.88,
+     "anim": "fade",
+     "html": "of the questions"
+    },
+    {
+     "y": 1640,
+     "cls": "lbl",
+     "align": "center",
+     "w": 920,
+     "t": 32.74,
+     "anim": "fade",
+     "html": "Zyada focus &nbsp;→&nbsp; strong part"
+    }
+   ]
+  },
+  {
+   "start": 39.1,
+   "end": 41.86,
+   "tone": "obsidian",
+   "bg": "#16234A",
+   "sweep": 40.2,
+   "objects": [
+    {
+     "src": "assets/gen2_marksheet_95.png",
+     "x": 40,
+     "y": 380,
+     "w": 1000,
+     "t": 39.12,
+     "drift": 16
+    }
+   ],
+   "texts": [
+    {
+     "y": 300,
+     "html": "<span class=\"lbl\">Reason 03 &nbsp;//&nbsp; Last year</span>",
+     "anim": "fade",
+     "t": 39.15
+    },
+    {
+     "y": 1460,
+     "cls": "disp",
+     "style": "font-size:116px",
+     "t": 40.12,
+     "html": "<span class=\"m\"><span class=\"ln\"><em>Toppers</em> ne bhi</span></span>",
+     "sfx": "thump"
+    },
+    {
+     "y": 1590,
+     "cls": "body",
+     "t": 40.9,
+     "anim": "fade",
+     "html": "Abhay Batch use kiya tha."
+    }
+   ]
+  }
+ ],
+ "streams": [
+  [
+   2.8,
+   4.3
+  ],
+  [
+   24.6,
+   26.1
+  ]
+ ],
+ "marks": [],
+ "punchcuts": [
+  [
+   0.0,
+   1.08
+  ],
+  [
+   1.46,
+   1.16
+  ],
+  [
+   2.78,
+   1.08
+  ],
+  [
+   5.42,
+   1.0
+  ],
+  [
+   6.6,
+   1.14
+  ],
+  [
+   7.98,
+   1.0
+  ],
+  [
+   11.42,
+   1.0
+  ],
+  [
+   16.45,
+   1.12
+  ],
+  [
+   18.28,
+   1.0
+  ],
+  [
+   20.4,
+   1.0
+  ],
+  [
+   21.3,
+   1.0
+  ],
+  [
+   22.72,
+   1.14
+  ],
+  [
+   23.5,
+   1.0
+  ],
+  [
+   24.6,
+   1.18
+  ],
+  [
+   25.12,
+   1.0
+  ],
+  [
+   26.66,
+   1.12
+  ],
+  [
+   27.92,
+   1.0
+  ],
+  [
+   33.8,
+   1.14
+  ],
+  [
+   35.44,
+   1.2
+  ],
+  [
+   36.68,
+   1.14
+  ],
+  [
+   37.44,
+   1.04
+  ],
+  [
+   38.97,
+   1.0
+  ],
+  [
+   41.86,
+   1.16
+  ],
+  [
+   42.58,
+   1.22
+  ],
+  [
+   43.18,
+   1.08
+  ]
+ ],
+ "pushes": [
+  [
+   0,
+   2.78,
+   1.0,
+   1.035
+  ],
+  [
+   5.42,
+   3.0,
+   1.0,
+   1.035
+  ],
+  [
+   16.45,
+   1.83,
+   1.0,
+   1.035
+  ],
+  [
+   21.3,
+   6.6,
+   1.0,
+   1.035
+  ],
+  [
+   33.8,
+   4.4,
+   1.0,
+   1.035
+  ],
+  [
+   41.86,
+   3.3,
+   1.0,
+   1.035
+  ]
+ ],
+ "extra_cues": [
+  [
+   "riser",
+   2.78,
+   -27,
+   "end"
+  ],
+  [
+   "riser",
+   43.18,
+   -25,
+   "end"
+  ],
+  [
+   "drone",
+   0.0,
+   -34,
+   "start"
+  ]
+ ]
+}
