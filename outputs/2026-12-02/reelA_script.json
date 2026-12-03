@@ -1,0 +1,101 @@
+{
+ "title": "Paper Trap #1",
+ "voices": {
+  "N": "FZkK3TvQ0pjyDmT8fzIW",
+  "golu": "4iqKdEXMW8NRF8USiS3Q"
+ },
+ "outro": 1.2,
+ "lines": [
+  {
+   "speaker": "N",
+   "text": "Pehli baar mein sahi bola, toh maan jaayenge.",
+   "say": "[challenging] पहली बार में सही बोला, तो मान जाएँगे।",
+   "caps": "Pehli baar | mein *sahi | bola, toh | *maan jaayenge."
+  },
+  {
+   "speaker": "N",
+   "text": "Golu roz do chapter padhta hai.",
+   "say": "[storytelling] गोलू रोज़ दो चैप्टर पढ़ता है।",
+   "caps": "Golu roz | *do chapter | padhta hai."
+  },
+  {
+   "speaker": "N",
+   "text": "Par har teesre din, ek purana chapter bhool jaata hai.",
+   "say": "[mysterious] पर हर तीसरे दिन, एक पुराना चैप्टर भूल जाता है।",
+   "caps": "Par har | *teesre din, | ek purana | chapter | *bhool jaata | hai."
+  },
+  {
+   "speaker": "N",
+   "text": "Tees din baad, kitne chapter yaad hain?",
+   "say": "[curious] तीस दिन बाद, कितने चैप्टर याद हैं?",
+   "caps": "*Tees din | baad, kitne | chapter | *yaad hain?"
+  },
+  {
+   "speaker": "N",
+   "text": "Jawab comment mein likho. Teen, do, ek.",
+   "say": "[urgent] जवाब कमेंट में लिखो। [fast] तीन, दो, एक।",
+   "caps": "Jawab | *comment | mein likho. | *Teen, | *do, | *ek."
+  },
+  {
+   "speaker": "N",
+   "text": "Saath bola na? Galat.",
+   "say": "[smug] साठ बोला ना? [laughs] गलत।",
+   "caps": "*Saath | bola na? | *Galat."
+  },
+  {
+   "speaker": "N",
+   "text": "Teen din mein chhe padhe, ek gaya. Bache paanch. Aise das baar. Pachaas.",
+   "say": "[explaining] तीन दिन में छह पढ़े, एक गया। बचे पाँच। ऐसे दस बार। [proud] पचास।",
+   "caps": "Teen din | mein *chhe | padhe, | *ek gaya. | Bache | *paanch. | Aise | *das baar. | *Pachaas."
+  },
+  {
+   "speaker": "N",
+   "text": "Par asli trap ye nahi hai.",
+   "say": "[whispers] पर असली ट्रैप ये नहीं है।",
+   "caps": "Par *asli | *trap | ye nahi | hai."
+  },
+  {
+   "speaker": "golu",
+   "text": "Matlab main bhi bhool raha hoon?",
+   "say": "[worried] मतलब मैं भी भूल रहा हूँ?",
+   "caps": "Matlab | main bhi | *bhool | *raha hoon?"
+  },
+  {
+   "speaker": "N",
+   "text": "Bina revision ke, padha hua dheere dheere udd jaata hai.",
+   "say": "[serious] बिना रिवीज़न के, पढ़ा हुआ धीरे धीरे उड़ जाता है।",
+   "caps": "Bina | *revision ke, | padha hua | dheere | dheere | *udd jaata | hai."
+  },
+  {
+   "speaker": "N",
+   "text": "Aur paper mein wahi aata hai, jo tumne teen hafte pehle padha tha.",
+   "say": "[dramatic] और पेपर में वही आता है, जो तुमने तीन हफ़्ते पहले पढ़ा था।",
+   "caps": "Aur | *paper mein | wahi aata | hai, jo | tumne | *teen hafte | *pehle | padha tha."
+  },
+  {
+   "speaker": "N",
+   "text": "Isliye Zeta ka Ace My Exams, revision bhi khud schedule karta hai.",
+   "say": "[confident] इसलिए ज़ेटा का ऐस माय एग्ज़ाम्स, रिवीज़न भी ख़ुद शेड्यूल करता है।",
+   "caps": "Isliye | *Zeta ka | *Ace My | *Exams, | revision bhi | *khud | schedule | karta hai."
+  },
+  {
+   "speaker": "N",
+   "text": "Din miss hua? Plan khud adjust.",
+   "say": "[casual] दिन मिस हुआ? प्लान ख़ुद एडजस्ट।",
+   "caps": "Din | *miss hua? | Plan khud | *adjust."
+  },
+  {
+   "speaker": "N",
+   "text": "Agla Paper Trap kal. Follow kar lo, warna miss. Aur code SM40, is hafte chaalees percent off.",
+   "say": "[friendly] अगला पेपर ट्रैप कल। फ़ॉलो कर लो, वरना मिस। और कोड एस एम फ़ोर्टी, इस हफ़्ते चालीस परसेंट ऑफ़।",
+   "caps": "Agla | *Paper Trap | kal. | *Follow | kar lo, | warna miss. | Aur code | *SM40, | is hafte | *chaalees | *percent off."
+  },
+  {
+   "speaker": "N",
+   "text": "Sach batao, tumne kya bola tha?",
+   "say": "[teasing] सच बताओ, तुमने क्या बोला था?",
+   "caps": "Sach | batao, | tumne | *kya bola | tha?"
+  }
+ ],
+ "music": "bounce"
+}
