@@ -50,6 +50,23 @@
    "post_time": "18:30",
    "prebuilt": true,
    "caption_match": "Huss Town|inthistown|Huss"
+  },
+  "papertrap": {
+   "title": "Paper Trap",
+   "account": "main",
+   "trial": false,
+   "post_time": "18:30",
+   "prebuilt": true,
+   "caption_match": "Paper Trap|PAPER TRAP"
+  },
+  "trialreel": {
+   "title": "Nightly trial reel",
+   "account": "main",
+   "trial": true,
+   "graduation": "SS_PERFORMANCE",
+   "post_time": "20:00",
+   "prebuilt": true,
+   "caption_match": "."
   }
  }
 }
