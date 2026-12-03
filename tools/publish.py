@@ -8,6 +8,8 @@ pid = sys.argv[1]; date, series = pid[:10], pid[11:]
 ep = ROOT / 'episodes' / date / series; _, _, sc, meta, _ = episode(ep)
 led_p = ROOT / 'series' / series / 'published.json'; led = json.loads(led_p.read_text()) if led_p.exists() else []
 if any(e['id'] == pid for e in led): sys.exit(f'{pid} already published')
+if sc.get('post_via') == 'composio':   # approval only; the Claude posting task posts it via Composio Instagram at the slot time
+    print(f'{pid} approved; posted by the Claude posting task via Composio'); sys.exit(0)
 base = f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/releases/download/{pid}"
 trial = sc.get('graduation', 'MANUAL') if sc.get('trial') else None
 mid, link = ig.publish_reel(sc['account'], f'{base}/reel.mp4', meta['caption'], trial=trial, cover_url=f'{base}/cover.jpg')
