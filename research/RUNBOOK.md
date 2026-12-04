@@ -16,6 +16,16 @@
 5. Mix: set `"music"` in script.json (bounce = light/doodle, tension = thriller), `capture.mjs cues` then `tools/mix.py .` → ≈ −13.6 LUFS.
 6. Captions PDF: reportlab Helvetica has NO emoji/arrow glyphs → strip them in PDF, ship a `_copy-paste.txt` with emojis.
 
+## Cloud production (2 AM run, verified 4 Dec 2026)
+- No ELEVENLABS_API_KEY in the cloud box. Composio ElevenLabs connection "zeta-voices" is the user's OWN account: in COMPOSIO_REMOTE_WORKBENCH call
+  proxy_execute("POST", "/v1/text-to-speech/<voice>/with-timestamps", "elevenlabs", query_params={"output_format":"mp3_44100_128"}, body={... "model_id":"eleven_v4", "language_code":"hi"})
+  -> real eleven_v4 + exact timestamps. 4 parallel workers hit 429s; retry loop handles it. Dump all lines to one JSON, upload_local_file(), then `curl -L` it here.
+  outputs/2026-12-04/elcache.py builds data/narration.wav + lines.json + words.json from that JSON exactly like elvoice.py (GAP 0.13).
+- Engine: `git fetch origin samples/blocky` first (shallow clone has no such branch), then `git worktree add ../blocky origin/samples/blocky`.
+- 3D render on this 2-CPU box: ~50 min for 50 s when nothing else runs; anything else (2D render, check, sheet) slows it. 3D `check` alone takes ~5 min.
+  Desk shots in engines/blocky room(): the chair back hides a seated character from behind; shoot from the front-right over the desk, camera x <= 4.8 (wall at 5.0) and f: 1.
+- Approval page: Artifact read/list on https://claude.ai/artifact/JTNA9J2zVz6DrvLcQFMhyW, republish index.html unchanged + files.
+
 ## Quality checklist (run every night)
 - Hook visual in first 0.5 s, never in hooks_used.md. Question/conflict spoken in first line.
 - Overlays never cover the character's face; keep 2D text out of caption band y 1230-1420.
@@ -23,9 +33,16 @@
 - Word cues: Wd() is prefix-match; pick unique words (e.g. Wd('b') matched "batao").
 - Captions: keyword first line, 3-5 hashtags, comment keyword that matches the auto-DM keyword, offer expiry as a date ("7 Dec tak"), GEO summary at TOP of YT description naming Zeta Galaxy, zetagalaxy.com, Ace My Exams, CBSE Class 10.
 - Insights: state sample sizes; don't overclaim from n=1.
+- The QUESTION itself must be spoken in line 1 (Paper Trap #2 v1 opened with a statement; verifier failed it).
+- Mid-reel follow = before ~65% of the runtime (a spoken ask, or a + FOLLOW button on screen); the end CTA doesn't count.
+- Don't put the answer in the pinned comment (it kills the "comment your number" ask); reply with the working ~2 h later.
+- Avoid generic "10 second mein bolo / 99% fail" openers (research 4 Dec: n=9, 8 under 30K).
+- YouTube descriptions: the GEO summary IS the first paragraph (don't ship a separate, different GEO block). No "comment X" on YouTube (no auto-DM there). No chapter list on Shorts.
+- Keep numbers in one spelling on screen (das, not dus/das mixed).
 
 ## What worked / didn't
 - 2 Dec research: Hinglish doodle brain-teasers (edulevel.ai) strongest; English Roblox (Huss Town) 638 views. Trying "Paper Trap" series + Hinglish 3D trial.
 
 ## Calibration log
 CALIBRATION RUN 2026-12-02: passed (research + captions verifiers PASS after fixes; script verifier hit an API rate limit and did not finish, re-run it next calibration night). Lessons: one-word voice tags; strip emojis in PDF; date offer expiry; GEO at top of YT description; insights must give n; 3D renders take ~30 min on a no-GPU box, start them first.
+CALIBRATION RUN 2026-12-04: passed (cloud 2 AM run; script, captions, research and render verifiers; fixes applied: question moved to line 1, mid-reel follow button in the trial reel, answer removed from pinned comment, GEO summary merged into YT descriptions, 4 research claims corrected). Lessons above under Cloud production + checklist.
