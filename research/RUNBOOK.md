@@ -24,7 +24,8 @@
 - Engine: `git fetch origin samples/blocky` first (shallow clone has no such branch), then `git worktree add ../blocky origin/samples/blocky`.
 - 3D render on this 2-CPU box: ~50 min for 50 s when nothing else runs; anything else (2D render, check, sheet) slows it. 3D `check` alone takes ~5 min.
   Desk shots in engines/blocky room(): the chair back hides a seated character from behind; shoot from the front-right over the desk, camera x <= 4.8 (wall at 5.0) and f: 1.
-- Approval page: Artifact read/list on https://claude.ai/artifact/JTNA9J2zVz6DrvLcQFMhyW, republish index.html unchanged + files.
+- Approval page: Artifact read/list on https://claude.ai/artifact/JTNA9J2zVz6DrvLcQFMhyW, republish index.html unchanged + files. Page files max 16 MB each: 3D reels (~22 MB) need a preview copy (libx264 -crf 25 -c:a copy). Each queued reel gets its own GitHub run, so each card has its own approve link.
+- The cloud box can restart mid-render (4 Dec: lost a 3D render at 1350/1532). Queue each reel as soon as it passes QA.
 
 - USER RULE (4 Dec): finish in the 2 AM run (or straight after a limit reset). As soon as ONE reel passes QA, queue it (its own commit) and put it on the approval page; don't hold it for the other reel.
 
