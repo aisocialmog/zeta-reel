@@ -26,6 +26,8 @@
   Desk shots in engines/blocky room(): the chair back hides a seated character from behind; shoot from the front-right over the desk, camera x <= 4.8 (wall at 5.0) and f: 1.
 - Approval page: Artifact read/list on https://claude.ai/artifact/JTNA9J2zVz6DrvLcQFMhyW, republish index.html unchanged + files.
 
+- USER RULE (4 Dec): finish in the 2 AM run (or straight after a limit reset). As soon as ONE reel passes QA, queue it (its own commit) and put it on the approval page; don't hold it for the other reel.
+
 ## Quality checklist (run every night)
 - Hook visual in first 0.5 s, never in hooks_used.md. Question/conflict spoken in first line.
 - Overlays never cover the character's face; keep 2D text out of caption band y 1230-1420.
