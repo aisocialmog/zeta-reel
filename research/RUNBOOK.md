@@ -29,6 +29,18 @@
 
 - USER RULE (4 Dec): finish in the 2 AM run (or straight after a limit reset). As soon as ONE reel passes QA, queue it (its own commit) and put it on the approval page; don't hold it for the other reel.
 
+## Added 5 Dec 2026 (standard run)
+- BEFORE picking topics, pull the last ~15 @zetagalaxy.learn posts (Composio INSTAGRAM_GET_IG_USER_MEDIA, fields incl. caption + insights.metric(views,reach,saved,shares)). Other sessions post batches too: on 5 Dec the planned trial topic ("6 chapters = aadhe marks") had been posted 2 h earlier; caught only after a 3D render had started (lost ~15 min).
+- If research/ has no *_plan.md from last night, use the newest *_insights.md if it is < 30 h old and say so in the PDF.
+- Word cues: Wd(word, line) returns the FIRST prefix match. For repeated words ("ek ... teen, do, ek") use lineWords(i)[k].s (k-th word).
+- Composio ElevenLabs via workbench proxy_execute with 3 threads: 24 lines in ~17 s, no 429s.
+- Blocky 3D sizes: a standing avatar's face is at y ~2.3 (classroom units). Solo shot: camera ~5.2 in front, target y 2.2, fov 44 -> face ~y 870 px, so 2D chips at y <= 450 or ~1110-1190 stay off the face.
+- Classroom wide shots: the 3x3 desks block anyone behind them; hide desk meshes (children of C.G at y 1.2 / 0.58) for lineups. Night in the classroom needs scene.environmentIntensity ~0.05 + a 2D multiply tint, the ceiling lights are emissive.
+- A 2D reel renders in ~1.5 min even while a 3D render runs; a 3D render on this box took ~55 min for 47 s.
+- 3D fix without a full re-render: render only the changed shots (`capture.mjs video seg.mp4 START END`, frame-aligned times), splice with ffmpeg trim/concat by frame number, mux the new data/mix.wav (5 Dec: ~5 min instead of ~50).
+- QA 5 Dec: big 2D cards (coupon) over a wide lineup cover faces; put them above the head tags (y ~250-560).
+- Pinned comment AND caption must not explain the trap (QA 5 Dec: "12 - 5 gaps ginta hai" in the caption spoiled the comment ask). Put the working only in the 2-hour reply.
+
 ## Quality checklist (run every night)
 - Hook visual in first 0.5 s, never in hooks_used.md. Question/conflict spoken in first line.
 - Overlays never cover the character's face; keep 2D text out of caption band y 1230-1420.
