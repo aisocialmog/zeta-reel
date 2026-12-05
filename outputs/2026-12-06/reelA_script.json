@@ -1,0 +1,83 @@
+{
+ "title": "Paper Trap #4",
+ "voices": {
+  "N": "bUTE2M5LdnqaUCd5tJB3",
+  "golu": "4iqKdEXMW8NRF8USiS3Q"
+ },
+ "outro": 1.0,
+ "music": "bounce",
+ "lines": [
+  {
+   "speaker": "N",
+   "text": "Golu ke pachaas marks the. Pehle bees percent gire, phir bees percent badhe. Ab kitne?",
+   "say": "[challenging] गोलू के पचास मार्क्स थे। पहले बीस परसेंट गिरे, फिर बीस परसेंट बढ़े। अब कितने?",
+   "caps": "*Golu ke | *pachaas | marks the. | Pehle | *bees percent | *gire, | phir | *bees percent | *badhe. | *Ab | *kitne?"
+  },
+  {
+   "speaker": "N",
+   "text": "Sirf ek number comment karo. Teen, do, ek.",
+   "say": "[urgent] सिर्फ़ एक नंबर कमेंट करो। [fast] तीन, दो, एक।",
+   "caps": "Sirf | *ek number | *comment karo. | *Teen, | *do, | *ek."
+  },
+  {
+   "speaker": "golu",
+   "text": "Simple! Bees gaya, bees aaya. Wapas pachaas!",
+   "say": "[excited] सिंपल! बीस गया, बीस आया। वापस पचास!",
+   "caps": "*Simple! | *Bees | *gaya, | *bees | *aaya. | *Wapas | *pachaas!"
+  },
+  {
+   "speaker": "N",
+   "text": "Phas gaye. Dono percent alag number ke hain.",
+   "say": "[smug] फँस गए। दोनों परसेंट अलग नंबर के हैं।",
+   "caps": "*Phas | *gaye. | Dono | *percent | *alag | *number ke hain."
+  },
+  {
+   "speaker": "N",
+   "text": "Pachaas ka bees percent, das. Pachaas se chaalees.",
+   "say": "[explaining] पचास का बीस परसेंट, दस। पचास से चालीस।",
+   "caps": "*Pachaas ka | *bees percent, | *das. | Pachaas se | *chaalees."
+  },
+  {
+   "speaker": "N",
+   "text": "Ab chaalees ka bees percent, sirf aath. Chaalees plus aath, artaalees!",
+   "say": "[playful] अब चालीस का बीस परसेंट, सिर्फ़ आठ। चालीस प्लस आठ, अड़तालीस!",
+   "caps": "Ab | *chaalees ka | *bees percent, | sirf | *aath. | Chaalees | plus | *aath, | *artaalees!"
+  },
+  {
+   "speaker": "golu",
+   "text": "Matlab girna aasaan, wapas chadhna mushkil!",
+   "say": "[worried] मतलब गिरना आसान, वापस चढ़ना मुश्किल!",
+   "caps": "Matlab | *girna | *aasaan, | wapas | *chadhna | *mushkil!"
+  },
+  {
+   "speaker": "N",
+   "text": "Free revision plan chahiye? Comment karo TRAP. Aur follow kar lo.",
+   "say": "[friendly] फ़्री रिवीज़न प्लान चाहिए? कमेंट करो ट्रैप। और फ़ॉलो कर लो।",
+   "caps": "Free | *revision | *plan | chahiye? | Comment karo | *TRAP. | Aur | *follow | kar lo."
+  },
+  {
+   "speaker": "N",
+   "text": "Isliye gap mat aane do. Zeta pe roz ek chhota Today's mission, streak chalti rahe.",
+   "say": "[warm] इसलिए गैप मत आने दो। ज़ेटा पे रोज़ एक छोटा टुडेज़ मिशन, स्ट्रीक चलती रहे।",
+   "caps": "Isliye | *gap | mat aane do. | *Zeta pe | roz ek | *chhota | *Today's | *mission, | *streak | chalti rahe."
+  },
+  {
+   "speaker": "N",
+   "text": "Aur ek din chhoota, toh Ace My Exams plan khud adjust kar deta hai.",
+   "say": "[confident] और एक दिन छूटा, तो ऐस माय एग्ज़ाम्स प्लान ख़ुद एडजस्ट कर देता है।",
+   "caps": "Aur | *ek din | *chhoota, | toh | *Ace My | *Exams | plan | *khud | *adjust | kar deta hai."
+  },
+  {
+   "speaker": "N",
+   "text": "Agla Paper Trap kal. Code SM40, saat December tak chaalees percent off.",
+   "say": "[friendly] अगला पेपर ट्रैप कल। कोड एस एम फ़ोर्टी, सात दिसंबर तक चालीस परसेंट ऑफ़।",
+   "caps": "Agla | *Paper Trap | *kal. | Code | *SM40, | saat | *December tak | *chaalees | *percent off."
+  },
+  {
+   "speaker": "N",
+   "text": "Sach batao, tumne pehle kya bola tha? Pachaas ya artaalees?",
+   "say": "[teasing] सच बताओ, तुमने पहले क्या बोला था? पचास या अड़तालीस?",
+   "caps": "Sach | batao, | tumne | pehle | *kya bola | tha? | *Pachaas | ya | *artaalees?"
+  }
+ ]
+}

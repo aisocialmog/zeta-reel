@@ -1,0 +1,84 @@
+{
+ "title": "Trial · Aaj tum examiner ho",
+ "voices": {
+  "N": "bUTE2M5LdnqaUCd5tJB3",
+  "veer": "HrEP6VcINSSo6BOoRlQl",
+  "golu": "4iqKdEXMW8NRF8USiS3Q"
+ },
+ "outro": 0.8,
+ "music": "bounce",
+ "lines": [
+  {
+   "speaker": "N",
+   "text": "Kabhi socha hai, board examiner tumhari copy kaise padhta hai? Aaj tum examiner ho.",
+   "say": "[curious] कभी सोचा है, बोर्ड एग्ज़ामिनर तुम्हारी कॉपी कैसे पढ़ता है? आज तुम एग्ज़ामिनर हो।",
+   "caps": "Kabhi | *socha hai, | *board | *examiner | tumhari | *copy | kaise | *padhta hai? | *Aaj tum | *examiner ho."
+  },
+  {
+   "speaker": "N",
+   "text": "Preboard khatam. Copies exchange hui. Veer ke haath aayi Golu ki copy.",
+   "say": "[playful] प्रीबोर्ड ख़तम। कॉपीज़ एक्सचेंज हुईं। वीर के हाथ आई गोलू की कॉपी।",
+   "caps": "*Preboard | *khatam. | Copies | *exchange | hui. | *Veer ke | haath aayi | *Golu ki | *copy."
+  },
+  {
+   "speaker": "veer",
+   "text": "Pehla answer. Teen page likha hai, par answer hai kahan?",
+   "say": "[confused] पहला आंसर। तीन पेज लिखा है, पर आंसर है कहाँ?",
+   "caps": "*Pehla | *answer. | *Teen page | likha hai, | par | *answer | *hai kahan?"
+  },
+  {
+   "speaker": "N",
+   "text": "Answer sahi tha. Par na heading, na underline. Examiner ko dhoondhna pada.",
+   "say": "[calm] आंसर सही था। पर न हेडिंग, न अंडरलाइन। एग्ज़ामिनर को ढूँढना पड़ा।",
+   "caps": "Answer | *sahi tha. | Par | *na heading, | *na underline. | Examiner ko | *dhoondhna | *pada."
+  },
+  {
+   "speaker": "veer",
+   "text": "Doosra sawaal. Seedha x barabar do, teen. Steps kahan hain?",
+   "say": "[surprised] दूसरा सवाल। सीधा एक्स बराबर दो, तीन। स्टेप्स कहाँ हैं?",
+   "caps": "*Doosra | sawaal. | Seedha | *x barabar | *do, | *teen. | *Steps | *kahan hain?"
+  },
+  {
+   "speaker": "N",
+   "text": "Steps nahi dikhe, toh examiner kaise samjhe ki tumne kiya kaise?",
+   "say": "[serious] स्टेप्स नहीं दिखे, तो एग्ज़ामिनर कैसे समझे कि तुमने किया कैसे?",
+   "caps": "*Steps | *nahi dikhe, | toh | examiner | kaise | *samjhe | ki tumne | *kiya | *kaise?"
+  },
+  {
+   "speaker": "N",
+   "text": "Ye galtiyan tum bhi karte ho? Follow karo, aur comment karo PLAN. Free plan DM mein.",
+   "say": "[friendly] ये गलतियाँ तुम भी करते हो? फ़ॉलो करो, और कमेंट करो प्लान। फ़्री प्लान डीएम में।",
+   "caps": "Ye | *galtiyan | tum bhi | *karte ho? | *Follow | karo, | aur | comment | karo | *PLAN. | Free plan | *DM mein."
+  },
+  {
+   "speaker": "veer",
+   "text": "Teesra. Diagram toh bana hai, par ek bhi label nahi!",
+   "say": "[annoyed] तीसरा। डायग्राम तो बना है, पर एक भी लेबल नहीं!",
+   "caps": "*Teesra. | *Diagram | toh bana hai, | par | ek bhi | *label | *nahi!"
+  },
+  {
+   "speaker": "golu",
+   "text": "Bhai, pehle apni copy toh dekh!",
+   "say": "[laughing] भाई, पहले अपनी कॉपी तो देख!",
+   "caps": "*Bhai, | pehle | *apni | *copy | toh | *dekh!"
+  },
+  {
+   "speaker": "N",
+   "text": "Veer ki copy mein bhi, wahi teen galtiyan.",
+   "say": "[dramatic] वीर की कॉपी में भी, वही तीन गलतियाँ।",
+   "caps": "*Veer ki | *copy | mein bhi, | *wahi | *teen | *galtiyan."
+  },
+  {
+   "speaker": "N",
+   "text": "Isliye Zeta pe Mock Test do, galti pehle pakdo. Phir copy mein heading, steps, label.",
+   "say": "[warm] इसलिए ज़ेटा पे मॉक टेस्ट दो, गलती पहले पकड़ो। फिर कॉपी में हेडिंग, स्टेप्स, लेबल।",
+   "caps": "Isliye | *Zeta pe | *Mock Test | do, | *galti | *pehle | *pakdo. | Phir | copy mein | *heading, | *steps, | *label."
+  },
+  {
+   "speaker": "golu",
+   "text": "Tumhari copy mein kaunsi galti hai? Ek, do ya teen?",
+   "say": "[teasing] तुम्हारी कॉपी में कौन सी गलती है? एक, दो या तीन?",
+   "caps": "Tumhari | *copy mein | *kaunsi | *galti hai? | *Ek, | *do | ya | *teen?"
+  }
+ ]
+}

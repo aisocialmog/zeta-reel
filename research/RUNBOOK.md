@@ -41,6 +41,16 @@
 - QA 5 Dec: big 2D cards (coupon) over a wide lineup cover faces; put them above the head tags (y ~250-560).
 - Pinned comment AND caption must not explain the trap (QA 5 Dec: "12 - 5 gaps ginta hai" in the caption spoiled the comment ask). Put the working only in the 2-hour reply.
 
+## Added 6 Dec 2026 (standard run)
+- Research run left no plan: fallback via one research agent (Composio YouTube search.list; videos.list hit the daily API quota, so views were read from public watch pages). Took ~5 min; start it in the background at STEP 0.
+- Composio Instagram now has TWO accounts: pass account="instagram_unsole-vanman" (= @zetagalaxy.learn) to run_composio_tool, else it errors.
+- Narrator voice Vihan (bUTE2M5LdnqaUCd5tJB3, playbook pick) speaks slower than Bunty: 13 lines came to 66 s. Budget ~4.3 s per line; 12 short lines + atempo 1.15 lands at ~50-52 s.
+- Hybrid trial reels: make close-ups pure 2D shots (no blit) and keep 3D to ~25 s of the reel -> whole 3D render took ~17 min (vs ~50).
+- Frame 0 must already show the hook object in place (QA failed both reels for drop-in/slam-from-off-screen at t=0). Animate a small settle (<= 70 px), not an entrance.
+- Captions: a caps chunk that mixes plain + *starred words ("karo *TRAP.", "na *heading,") renders the plain word tiny above the starred one. Star whole chunks or keep them plain.
+- YouTube/IG copy must never state how CBSE actually checks copies ("aise check hoti hai"); phrase as a question or a peer swap. YT description of a Paper Trap must not give the answer.
+- Paper Trap #3 (5 Dec) never got approved/posted (its run 47422702427 still waiting). Episode numbering follows QUEUED meta.json anyway, per the prompt.
+
 ## Quality checklist (run every night)
 - Hook visual in first 0.5 s, never in hooks_used.md. Question/conflict spoken in first line.
 - Overlays never cover the character's face; keep 2D text out of caption band y 1230-1420.
