@@ -1,20 +1,29 @@
 [
- {
-  "id": "2026-12-03-trialreel",
-  "date": "2026-12-03",
-  "media_id": null,
-  "permalink": null,
-  "trial": true,
-  "via": "manual",
-  "published_at": "2026-12-03"
- },
- {
-  "id": "2026-12-04-trialreel",
-  "date": "2026-12-04",
-  "media_id": "18105607403067301",
-  "permalink": "https://www.instagram.com/reel/Dgh7HTdpisP/",
-  "trial": true,
-  "via": "composio",
-  "published_at": "2026-12-04T14:31:13Z"
- }
+  {
+    "id": "2026-12-03-trialreel",
+    "date": "2026-12-03",
+    "media_id": null,
+    "permalink": null,
+    "trial": true,
+    "via": "manual",
+    "published_at": "2026-12-03"
+  },
+  {
+    "id": "2026-12-04-trialreel",
+    "date": "2026-12-04",
+    "media_id": "18105607403067301",
+    "permalink": "https://www.instagram.com/reel/Dgh7HTdpisP/",
+    "trial": true,
+    "via": "composio",
+    "published_at": "2026-12-04T14:31:13Z"
+  },
+  {
+    "id": "2026-12-05-trialreel",
+    "date": "2026-12-05",
+    "media_id": "18612372091067082",
+    "permalink": "https://www.instagram.com/reel/DglGhqmTb8h/",
+    "trial": true,
+    "via": "composio",
+    "published_at": "2026-12-05T20:09:03Z"
+  }
 ]
